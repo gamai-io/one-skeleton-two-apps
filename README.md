@@ -7,7 +7,7 @@ evidence layer so the agent's claims can be checked by someone who does not trus
 ## The skeleton
 
 ```
-packages/receipt/receipt.py   87 lines: canonical JSON, SHA-256 chain, HMAC signature,
+packages/receipt/receipt.py  105 lines: canonical JSON, SHA-256 chain, HMAC signature,
                               deterministic judge(), ledger verify()
 apps/quote_service/app.py    machine-sales quote (pricing, VAT 17%, total)
 apps/invoice_check/app.py    supplier invoice entry (known supplier, VAT rate, sum, duplicate)
